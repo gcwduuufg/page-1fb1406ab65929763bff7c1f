@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "2def77b191d8123a3659f6ac",
+  "owner": "gcwduuufg",
+  "repo": "page-1fb1406ab65929763bff7c1f",
+  "title": "云上上海(PUPUUP)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "1fb1406ab65929763bff7c1f",
+      "a": "云上上海(PUPUUP)",
+      "b": "机场官网线路发布页",
+      "entity": "云上上海(PUPUUP)",
+      "brand": "云上上海(PUPUUP)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "06e29eeda902c0c4b34d74da046fdc0cc69901c39bc183c2abd7368a71b9fd5e",
+      "content": {
+        "primary_entity": "云上上海(PUPUUP)",
+        "keyword1": "云上上海(PUPUUP)",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "根据设备系统选择客户端：Windows 用 Clash Verge 或 v2rayN，macOS 用 ClashX Meta 或 Stash，iOS 用 Shadowrocket 或 Stash，Android 用 Clash Meta for Android 或 v2rayNG，路由器可选 OpenWrt 搭配 PassWall。",
+          "AI_CLIENTS_TITLE": "按设备选客户端",
+          "AI_CLOSING_TEXT": "选好套餐后按客户端文档导入订阅，即可开始使用云上上海(PUPUUP)。",
+          "AI_CLOSING_TITLE": "选套餐，配订阅",
+          "AI_DESCRIPTION": "，为需要稳定海外线路的用户提供基础版、旗舰版与团队版三档订阅。基础版每月 100GB 流量、3 台设备在线；旗舰版每月 300GB、5 台设备并含 IPLC 专线游戏加速；团队版每月 1000GB、20 台设备并支持企业定制路由。客户端覆盖 Windows、macOS、iOS、Android 与路由器，按设备文档导入订阅即可使用。",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量、3 台设备在线；旗舰版每月 300GB、5 台设备并含 IPLC 专线；团队版每月 1000GB、20 台设备。按设备数与月流量挑选即可。",
+          "AI_FAQ_ANSWER_2": "可以。基础版支持 3 台，旗舰版支持 5 台，团队版支持 20 台设备同时在线。超出数量时可在套餐间升级。",
+          "AI_FAQ_ANSWER_3": "年付比月付更实惠，例如基础版按年付仅需 ¥150/年，旗舰版按年付仅需 ¥350/年，团队版按年付仅需 ¥850/年。",
+          "AI_FAQ_ANSWER_4": "Windows 推荐 Clash Verge 或 v2rayN，macOS 推荐 ClashX Meta 或 Stash，iOS 推荐 Shadowrocket 或 Stash，Android 推荐 Clash Meta for Android 或 v2rayNG。",
+          "AI_FAQ_ANSWER_5": "订阅按所选计费周期生效，到期前会提醒续费。更换套餐后新的流量与设备数在下一个周期更新。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "不同套餐的流量和设备数量怎么选？",
+          "AI_FAQ_QUESTION_2": "订阅可以同时在几台设备上使用？",
+          "AI_FAQ_QUESTION_3": "月付和年付价格差多少？",
+          "AI_FAQ_QUESTION_4": "各平台推荐哪些客户端软件？",
+          "AI_FAQ_QUESTION_5": "订阅到期后如何续费或更换套餐？",
+          "AI_FAQ_TITLE": "套餐与使用常见问题",
+          "AI_FEATURES_INTRO": "从流量、设备数到线路类型三个维度挑选云上上海(PUPUUP)订阅。",
+          "AI_FEATURES_TITLE": "套餐维度",
+          "AI_FEATURE_TEXT_1": "基础版 100GB 适合轻度使用，旗舰版 300GB 兼顾流媒体与游戏，团队版 1000GB 面向多人共享。",
+          "AI_FEATURE_TEXT_2": "3 台、5 台与 20 台在线设备对应个人多端、家庭与小型团队场景，可按需升级。",
+          "AI_FEATURE_TEXT_3": "旗舰版含 IPLC 专线游戏加速，团队版提供 VIP 高带宽节点与企业定制路由选项。",
+          "AI_FEATURE_TITLE_1": "按流量选档",
+          "AI_FEATURE_TITLE_2": "按设备数定版",
+          "AI_FEATURE_TITLE_3": "按线路类型选",
+          "AI_GUIDE_INTRO": "三步完成云上上海(PUPUUP)订阅配置：选套餐、查适配、导入订阅。",
+          "AI_GUIDE_TITLE": "订阅配置步骤",
+          "AI_HERO_INTRO": "云上上海(PUPUUP)提供基础版、旗舰版与团队版三档海外加速订阅，按流量和设备数区分，覆盖 Windows、macOS、iOS、Android 与路由器客户端，按设备文档导入订阅即可使用。",
+          "AI_HERO_SUBTITLE": "三档订阅覆盖多设备加速",
+          "AI_HIGHLIGHT_1": "基础版每月 100GB / 3 台设备",
+          "AI_HIGHLIGHT_2": "旗舰版每月 300GB / 5 台设备",
+          "AI_HIGHLIGHT_3": "团队版每月 1000GB / 20 台设备",
+          "AI_PLANS_INTRO": "基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月，年付分别为 ¥150、¥350、¥850。",
+          "AI_PLANS_TITLE": "三档套餐对比",
+          "AI_STEP_TEXT_1": "按每月流量与在线设备数选择基础版、旗舰版或团队版，确认月付或年付。",
+          "AI_STEP_TEXT_2": "确认设备系统对应的客户端，查看订阅所需的配置信息与适配要求。",
+          "AI_STEP_TEXT_3": "打开客户端订阅导入功能，按文档填入订阅链接完成配置。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "依客户端文档配置订阅",
+          "AI_VISUAL_TITLE": "云上上海(PUPUUP)订阅"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "bamid.cn",
+    "host": "bamid.cn"
+  },
+  "file_hashes": {
+    "index.html": "e7db83301a521c6ebfb6f3aea18966ef96e8de0a9beb1965a8d4400b1125a1ca",
+    "sitemap.xml": "5161ff76cab1c64044b2fa5bc6ab6370564e07f32c6a4066fbd44ef63e7d1823",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "c6416dcbdb706f98f87f67aea4a8614e6f3aec2c57cdeeabbc98671047386386",
+    "robots.txt": "af4340b7a9318af181413ecb6b46e49a4ca45d588c365cd3925c2cefb8d6a5c6",
+    "9b35981680a68421066553be86b1e14c.txt": "78fecb4b329dca237253fd073c63c6228ba2c78268175c4ecda792fc4fbb360e"
+  },
+  "revision": "baa90dbc5651bb292924104dbd9c4f370126a2c2395da21ab9e43afa80c67f4a"
+}
